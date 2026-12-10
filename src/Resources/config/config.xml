@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="https://raw.githubusercontent.com/shopware/platform/trunk/src/Core/System/SystemConfig/Schema/config.xsd">
+
+    <card>
+        <title>Scope</title>
+        <title lang="de-DE">Geltungsbereich</title>
+
+        <input-field type="single-select">
+            <name>scope</name>
+            <label>Where does the minimalistic layout apply?</label>
+            <label lang="de-DE">Wo gilt das minimalistische Layout?</label>
+            <defaultValue>categories</defaultValue>
+            <options>
+                <option>
+                    <id>categories</id>
+                    <name>Selected categories</name>
+                    <name lang="de-DE">Einzelne Kategorien</name>
+                </option>
+                <option>
+                    <id>all</id>
+                    <name>All pages</name>
+                    <name lang="de-DE">Alle Seiten</name>
+                </option>
+                <option>
+                    <id>off</id>
+                    <name>Off</name>
+                    <name lang="de-DE">Aus</name>
+                </option>
+            </options>
+            <helpText>"Selected categories" evaluates the custom field "Show a minimalistic product list" on each category; the home page belongs to the sales channel's navigation root. "All pages" enables the layout everywhere, including product sliders on the home page and cross-selling on product pages.</helpText>
+            <helpText lang="de-DE">„Einzelne Kategorien" wertet das Zusatzfeld „Eine minimalistische Produktliste anzeigen" an der jeweiligen Kategorie aus — die Startseite gehört dabei zur Navigations-Wurzel des Verkaufskanals. „Alle Seiten" schaltet das Layout überall ein, auch für Produkt-Slider auf der Startseite und Cross-Selling auf Produktseiten.</helpText>
+        </input-field>
+    </card>
+</config>
